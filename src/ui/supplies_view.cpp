@@ -5,7 +5,7 @@
 #include <sstream>
 #include <iomanip>
 
-namespace diligent::ui {
+namespace digilentui::ui {
 
 ftxui::Component createSuppliesView(App& app) {
     using namespace ftxui;
@@ -94,4 +94,4 @@ ftxui::Component createSuppliesView(App& app) {
     });
 }
 
-} // namespace diligent::ui
+} // namespace digilentui::ui

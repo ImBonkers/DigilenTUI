@@ -10,7 +10,7 @@
 #include <ftxui/component/component.hpp>
 #include <ftxui/dom/elements.hpp>
 
-namespace diligent {
+namespace digilentui {
 
 App::App() {
     device_.enumerate();
@@ -120,7 +120,7 @@ ftxui::Component App::createUI() {
         auto content = tabContent->Render() | flex | border;
 
         auto statusBar = hbox({
-            text(" DiligentTUI") | bold | color(Color::Cyan),
+            text(" DigilenTUI") | bold | color(Color::Cyan),
             text(" | "),
             text(device_.isOpen()
                 ? device_.currentDevice().name + " [" + device_.currentDevice().serial + "]"
@@ -146,4 +146,4 @@ ftxui::Component App::createUI() {
     });
 }
 
-} // namespace diligent
+} // namespace digilentui

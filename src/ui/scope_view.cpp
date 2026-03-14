@@ -8,7 +8,7 @@
 #include <sstream>
 #include <iomanip>
 
-namespace diligent::ui {
+namespace digilentui::ui {
 
 static std::string fmtV(double v) {
     std::ostringstream ss;
@@ -251,4 +251,4 @@ ftxui::Component createScopeView(App& app) {
     });
 }
 
-} // namespace diligent::ui
+} // namespace digilentui::ui

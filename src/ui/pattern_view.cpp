@@ -3,7 +3,7 @@
 #include <ftxui/component/component.hpp>
 #include <ftxui/dom/elements.hpp>
 
-namespace diligent::ui {
+namespace digilentui::ui {
 
 ftxui::Component createPatternView(App& app) {
     using namespace ftxui;
@@ -97,4 +97,4 @@ ftxui::Component createPatternView(App& app) {
     });
 }
 
-} // namespace diligent::ui
+} // namespace digilentui::ui

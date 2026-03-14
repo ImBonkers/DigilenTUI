@@ -6,7 +6,7 @@
 #include <algorithm>
 #include <numeric>
 
-namespace diligent {
+namespace digilentui {
 
 Dmm::Dmm(DeviceManager& dev) : dev_(dev) {}
 
@@ -101,4 +101,4 @@ void Dmm::measureLoop() {
     }
 }
 
-} // namespace diligent
+} // namespace digilentui

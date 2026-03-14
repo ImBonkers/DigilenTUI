@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(DiligentTUI VERSION 0.1.0 LANGUAGES CXX)
+project(DigilenTUI VERSION 0.1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -55,22 +55,22 @@ set(SOURCES
     src/ui/static_io_view.cpp
 )
 
-add_executable(diligent_tui ${SOURCES})
+add_executable(digilentui ${SOURCES})
 
-target_include_directories(diligent_tui PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+target_include_directories(digilentui PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
-target_link_libraries(diligent_tui PRIVATE
+target_link_libraries(digilentui PRIVATE
     ftxui::screen
     ftxui::dom
     ftxui::component
 )
 
 if(DWF_MOCK)
-    target_compile_definitions(diligent_tui PRIVATE DWF_MOCK=1)
-    target_include_directories(diligent_tui PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/device/mock)
+    target_compile_definitions(digilentui PRIVATE DWF_MOCK=1)
+    target_include_directories(digilentui PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/device/mock)
 else()
-    target_include_directories(diligent_tui PRIVATE ${DWF_INCLUDE_DIR})
-    target_link_libraries(diligent_tui PRIVATE ${DWF_LIBRARY})
+    target_include_directories(digilentui PRIVATE ${DWF_INCLUDE_DIR})
+    target_link_libraries(digilentui PRIVATE ${DWF_LIBRARY})
 endif()
 
-target_link_libraries(diligent_tui PRIVATE pthread)
+target_link_libraries(digilentui PRIVATE pthread)

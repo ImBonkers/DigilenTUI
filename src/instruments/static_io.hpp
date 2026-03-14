@@ -3,7 +3,7 @@
 #include "device/device.hpp"
 #include <cstdint>
 
-namespace diligent {
+namespace digilentui {
 
 class StaticIO {
 public:
@@ -33,4 +33,4 @@ private:
     uint32_t outputValues_ = 0;
 };
 
-} // namespace diligent
+} // namespace digilentui

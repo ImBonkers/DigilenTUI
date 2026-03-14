@@ -1,6 +1,6 @@
 #include "instruments/logic.hpp"
 
-namespace diligent {
+namespace digilentui {
 
 LogicAnalyzer::LogicAnalyzer(DeviceManager& dev) : dev_(dev) {}
 
@@ -79,4 +79,4 @@ void LogicAnalyzer::captureLoop() {
     }
 }
 
-} // namespace diligent
+} // namespace digilentui

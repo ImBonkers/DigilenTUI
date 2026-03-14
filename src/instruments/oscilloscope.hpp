@@ -8,7 +8,7 @@
 #include <thread>
 #include <vector>
 
-namespace diligent {
+namespace digilentui {
 
 struct ScopeConfig {
     double sampleRate = 1e6;
@@ -63,4 +63,4 @@ private:
     std::function<void()> onDataReady_;
 };
 
-} // namespace diligent
+} // namespace digilentui

@@ -4,7 +4,7 @@
 #include "device/types.hpp"
 #include <vector>
 
-namespace diligent {
+namespace digilentui {
 
 class PowerSupply {
 public:
@@ -32,4 +32,4 @@ private:
     std::vector<SupplyChannelStatus> status_;
 };
 
-} // namespace diligent
+} // namespace digilentui

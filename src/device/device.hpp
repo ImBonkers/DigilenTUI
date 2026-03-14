@@ -5,7 +5,7 @@
 #include <string>
 #include <vector>
 
-namespace diligent {
+namespace digilentui {
 
 class DeviceManager {
 public:
@@ -34,4 +34,4 @@ private:
     DeviceInfo current_;
 };
 
-} // namespace diligent
+} // namespace digilentui

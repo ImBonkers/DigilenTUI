@@ -7,7 +7,7 @@
 #include <mutex>
 #include <thread>
 
-namespace diligent {
+namespace digilentui {
 
 struct DmmReadings {
     double dcVoltage = 0.0;
@@ -43,4 +43,4 @@ private:
     std::function<void()> onDataReady_;
 };
 
-} // namespace diligent
+} // namespace digilentui

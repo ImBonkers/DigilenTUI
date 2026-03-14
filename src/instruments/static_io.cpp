@@ -1,6 +1,6 @@
 #include "instruments/static_io.hpp"
 
-namespace diligent {
+namespace digilentui {
 
 StaticIO::StaticIO(DeviceManager& dev) : dev_(dev) {}
 
@@ -64,4 +64,4 @@ void StaticIO::setPinDirection(int pin, bool output) {
     setOutputEnable(outputEnable_);
 }
 
-} // namespace diligent
+} // namespace digilentui

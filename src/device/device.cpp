@@ -1,6 +1,6 @@
 #include "device/device.hpp"
 
-namespace diligent {
+namespace digilentui {
 
 DeviceManager::DeviceManager() = default;
 
@@ -67,4 +67,4 @@ std::string DeviceManager::lastError() const {
     return msg;
 }
 
-} // namespace diligent
+} // namespace digilentui

@@ -1,6 +1,6 @@
 #include "instruments/supplies.hpp"
 
-namespace diligent {
+namespace digilentui {
 
 PowerSupply::PowerSupply(DeviceManager& dev) : dev_(dev) {
     if (dev_.isOpen()) {
@@ -73,4 +73,4 @@ void PowerSupply::refresh() {
     }
 }
 
-} // namespace diligent
+} // namespace digilentui

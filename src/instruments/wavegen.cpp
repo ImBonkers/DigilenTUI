@@ -1,6 +1,6 @@
 #include "instruments/wavegen.hpp"
 
-namespace diligent {
+namespace digilentui {
 
 WaveformGenerator::WaveformGenerator(DeviceManager& dev) : dev_(dev) {
     if (dev_.isOpen()) {
@@ -55,4 +55,4 @@ void WaveformGenerator::resetAll() {
     for (int i = 0; i < channelCount_; ++i) reset(i);
 }
 
-} // namespace diligent
+} // namespace digilentui

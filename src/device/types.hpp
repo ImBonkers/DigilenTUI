@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-namespace diligent {
+namespace digilentui {
 
 // Trigger slope/edge
 enum class TriggerSlope { Rise, Fall, Either };
@@ -49,4 +49,4 @@ struct SupplyChannelStatus {
     double current_actual = 0.0;
 };
 
-} // namespace diligent
+} // namespace digilentui

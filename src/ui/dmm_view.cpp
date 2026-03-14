@@ -6,7 +6,7 @@
 #include <iomanip>
 #include <cmath>
 
-namespace diligent::ui {
+namespace digilentui::ui {
 
 static std::string fmtVal(double v, const std::string& unit) {
     std::ostringstream ss;
@@ -91,4 +91,4 @@ ftxui::Component createDmmView(App& app) {
     });
 }
 
-} // namespace diligent::ui
+} // namespace digilentui::ui

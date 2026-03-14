@@ -3,7 +3,7 @@
 #include <cmath>
 #include <numeric>
 
-namespace diligent {
+namespace digilentui {
 
 Oscilloscope::Oscilloscope(DeviceManager& dev) : dev_(dev) {}
 
@@ -156,4 +156,4 @@ ScopeMeasurements Oscilloscope::computeMeasurements(const Buffer& data, double s
     return m;
 }
 
-} // namespace diligent
+} // namespace digilentui

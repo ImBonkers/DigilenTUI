@@ -1,6 +1,6 @@
 #include "instruments/pattern.hpp"
 
-namespace diligent {
+namespace digilentui {
 
 PatternGenerator::PatternGenerator(DeviceManager& dev)
     : dev_(dev), config_(16) {
@@ -55,4 +55,4 @@ void PatternGenerator::reset() {
     for (auto& c : config_) c = {};
 }
 
-} // namespace diligent
+} // namespace digilentui

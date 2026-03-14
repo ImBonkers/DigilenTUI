@@ -5,7 +5,7 @@
 #include <ftxui/dom/canvas.hpp>
 #include <cstdint>
 
-namespace diligent::ui {
+namespace digilentui::ui {
 
 ftxui::Component createLogicView(App& app) {
     using namespace ftxui;
@@ -109,4 +109,4 @@ ftxui::Component createLogicView(App& app) {
     });
 }
 
-} // namespace diligent::ui
+} // namespace digilentui::ui

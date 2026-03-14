@@ -13,7 +13,7 @@
 #include <memory>
 #include <string>
 
-namespace diligent {
+namespace digilentui {
 
 class App {
 public:
@@ -60,4 +60,4 @@ private:
     };
 };
 
-} // namespace diligent
+} // namespace digilentui

@@ -4,7 +4,7 @@
 #include "device/types.hpp"
 #include <vector>
 
-namespace diligent {
+namespace digilentui {
 
 struct PatternChannelConfig {
     bool enabled = false;
@@ -32,4 +32,4 @@ private:
     std::vector<PatternChannelConfig> config_;
 };
 
-} // namespace diligent
+} // namespace digilentui

@@ -3,7 +3,7 @@
 #include <ftxui/component/component.hpp>
 #include <ftxui/dom/elements.hpp>
 
-namespace diligent::ui {
+namespace digilentui::ui {
 
 ftxui::Component createDashboard(App& app) {
     using namespace ftxui;
@@ -44,12 +44,12 @@ ftxui::Component createDashboard(App& app) {
         }
 
         auto logo = vbox({
-            text(R"(  ____  _ _ _                 _   _____ _   _ ___ )") | color(Color::Cyan),
-            text(R"( |  _ \(_) (_) __ _  ___ _ __| |_|_   _| | | |_ _|)") | color(Color::Cyan),
-            text(R"( | | | | | | |/ _` |/ _ \ '_ \  _| | | | | | || | )") | color(Color::Cyan),
-            text(R"( | |_| | | | | (_| |  __/ | | | |_ | | | |_| || | )") | color(Color::Cyan),
-            text(R"( |____/|_|_|_|\__, |\___|_| |_|\__||_|  \___/|___|)") | color(Color::Cyan),
-            text(R"(              |___/                                )") | color(Color::Cyan),
+            text(R"(  ____  _       _ _          _____ _   _ ___  )") | color(Color::Cyan),
+            text(R"( |  _ \(_) __ _(_) | ___ _ _|_   _| | | |_ _| )") | color(Color::Cyan),
+            text(R"( | | | | |/ _` | | |/ _ \ '_ \| | | | | || |  )") | color(Color::Cyan),
+            text(R"( | |_| | | (_| | | |  __/ | | | | | |_| || |  )") | color(Color::Cyan),
+            text(R"( |____/|_|\__, |_|_|\___|_| |_|_|  \___/|___| )") | color(Color::Cyan),
+            text(R"(          |___/                                )") | color(Color::Cyan),
         });
 
         auto instruments = vbox({
@@ -86,4 +86,4 @@ ftxui::Component createDashboard(App& app) {
     });
 }
 
-} // namespace diligent::ui
+} // namespace digilentui::ui

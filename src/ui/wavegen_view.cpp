@@ -7,7 +7,7 @@
 #include <sstream>
 #include <iomanip>
 
-namespace diligent::ui {
+namespace digilentui::ui {
 
 ftxui::Component createWavegenView(App& app) {
     using namespace ftxui;
@@ -204,4 +204,4 @@ ftxui::Component createWavegenView(App& app) {
     });
 }
 
-} // namespace diligent::ui
+} // namespace digilentui::ui

@@ -3,7 +3,7 @@
 #include "device/device.hpp"
 #include "device/types.hpp"
 
-namespace diligent {
+namespace digilentui {
 
 struct WavegenChannelConfig {
     bool enabled = false;
@@ -36,4 +36,4 @@ private:
     WavegenChannelConfig config_[2];
 };
 
-} // namespace diligent
+} // namespace digilentui
