@@ -40,13 +40,38 @@ struct ScopeMeasurements {
     double freq   = 0.0;
 };
 
+// Which AnalogIO nodes a supply rail exposes, and their limits.
+// Discovered at runtime — node indices are not the same on every device.
+struct SupplyCaps {
+    int    enableNode  = -1;
+    int    voltageNode = -1;
+    int    currentNode = -1;
+    double voltageMin  = 0.0;
+    double voltageMax  = 0.0;
+    double currentMin  = 0.0;
+    double currentMax  = 0.0;
+    bool   voltageReadback = false; // voltage node reports a measured value
+    bool   currentReadback = false; // current node reports a measured value
+};
+
 // Power supply channel status
 struct SupplyChannelStatus {
     std::string name;
     std::string label;
+    bool   enabled = false;
     double voltage_set = 0.0;
     double voltage_actual = 0.0;
+    double current_limit = 0.0;
     double current_actual = 0.0;
+};
+
+// Read-only housekeeping rails (USB/AUX input, temperature).
+// On the AD3 this is the only place current draw can actually be measured.
+struct SystemMonitor {
+    bool   valid = false;
+    double vusb = 0.0, iusb = 0.0;
+    double vaux = 0.0, iaux = 0.0;
+    double tempC = 0.0;
 };
 
 } // namespace digilentui
